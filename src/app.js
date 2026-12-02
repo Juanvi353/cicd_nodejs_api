@@ -46,7 +46,3 @@ function createApp(repository) {
   return app;
 }
 module.exports = { createApp };
-
-function sumar(a, b) {
-          return a + b;
-}
